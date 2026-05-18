@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIGSBYTE Games</title>
+    <meta name="description" content="Playable concepts and cinematic previews from the GIGSBYTE major project showcase.">
+    <link rel="icon" type="image/jpeg" href="tablogo.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <video autoplay muted loop playsinline preload="metadata" poster="game1.png" class="video-bg" aria-hidden="true">
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay" aria-hidden="true"></div>
+        <div class="noise-layer" aria-hidden="true"></div>
+
+        <header class="site-header">
+            <nav class="topbar">
+                <a href="index.html#home" class="brandmark" aria-label="GIGSBYTE home">
+                    <img src="navlogo-transparent.png" alt="GIGSBYTE logo" loading="eager" decoding="async">
+                </a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links" id="primary-navigation">
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#studio">Studio</a>
+                    <a href="index.html#games" class="active">Games</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+                <a href="index.html" class="nav-cta">Back to Landing Page</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="section">
+                <div class="section-heading reveal visible">
+                    <span class="eyebrow">Game Lineup</span>
+                    <h2>Detailed preview cards for the major project portfolio.</h2>
+                    <p>
+                        This page extends the new design system with a focused lineup view, keeping the same atmospheric
+                        palette and layered panel style as the landing page.
+                    </p>
+                </div>
+
+                <article class="game-card glass-card reveal visible" id="balance-odyssey">
+                    <div class="game-media">
+                        <img src="game1.png" alt="Balance Odyssey preview image" class="card-thumb" loading="eager" decoding="async">
+                        <video src="game1.mp4" class="card-preview" muted loop playsinline preload="none" poster="game1.png"></video>
+                    </div>
+                    <div class="game-content">
+                        <span class="card-tag">Precision Platformer</span>
+                        <h3>Balance Odyssey</h3>
+                        <p>
+                            A momentum-and-control challenge built around unstable paths, careful inputs, and high focus.
+                            This concept represents the atmospheric, cinematic side of the portfolio.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Strong emphasis on rhythm, patience, and checkpoint recovery</li>
+                            <li>Fits the glassmorphism presentation style naturally</li>
+                            <li>Useful as the flagship prototype for academic review</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="game-card glass-card alternate reveal visible" id="endless-runner">
+                    <div class="game-media">
+                        <img src="game2.jpeg" alt="Endless Runner preview image" class="card-thumb" loading="lazy" decoding="async">
+                        <video src="game2.mp4" class="card-preview" muted loop playsinline preload="none" poster="game2.jpeg"></video>
+                    </div>
+                    <div class="game-content">
+                        <span class="card-tag tertiary-tag">Velocity Runner</span>
+                        <h3>Endless Runner</h3>
+                        <p>
+                            A faster, more reactive concept built to contrast Balance Odyssey. The goal is constant movement,
+                            route reading, and surviving increasingly demanding obstacle patterns.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Designed to communicate momentum and pressure immediately</li>
+                            <li>Acts as the high-speed counterpart within the same studio lineup</li>
+                            <li>Presented in the same visual frame to unify the portfolio</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+    <script>
+        const topbar = document.querySelector('.topbar');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const primaryNavigation = document.querySelector('#primary-navigation');
+
+        const closeMenu = () => {
+            if (!topbar || !menuToggle) return;
+            topbar.classList.remove('menu-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open menu');
+        };
+
+        if (menuToggle && topbar && primaryNavigation) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = topbar.classList.toggle('menu-open');
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
+                menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+            });
+
+            primaryNavigation.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', closeMenu);
+            });
+
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 720) closeMenu();
+            });
+        }
+
+        document.querySelectorAll('.game-media').forEach((media) => {
+            const video = media.querySelector('.card-preview');
+            if (!video) return;
+
+            media.addEventListener('mouseenter', () => {
+                video.currentTime = 0;
+                video.play().catch(() => {});
+            });
+
+            media.addEventListener('mouseleave', () => {
+                video.pause();
+                video.currentTime = 0;
+            });
+        });
+    </script>
+</body>
+</html>

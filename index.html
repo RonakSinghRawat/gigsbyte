@@ -1,0 +1,383 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIGSBYTE | Atmospheric Student Game Studio</title>
+    <meta name="description" content="GIGSBYTE is a student-built game studio concept showcasing immersive prototypes, cinematic previews, and academic game development work.">
+    <link rel="icon" type="image/jpeg" href="tablogo.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <video autoplay muted loop playsinline preload="metadata" poster="game1.png" class="video-bg" aria-hidden="true">
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay" aria-hidden="true"></div>
+        <div class="noise-layer" aria-hidden="true"></div>
+
+        <header class="site-header">
+            <nav class="topbar">
+                <a href="#home" class="brandmark" aria-label="GIGSBYTE home">
+                    <img src="navlogo-transparent.png" alt="GIGSBYTE logo" loading="eager" decoding="async">
+                </a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links" id="primary-navigation">
+                    <a href="#home" data-section="home">Home</a>
+                    <a href="#studio" data-section="studio">Studio</a>
+                    <a href="#games" data-section="games">Games</a>
+                    <a href="#contact" data-section="contact">Contact</a>
+                </div>
+                <a href="games.html" class="nav-cta">View Lineup</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero section" id="home">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow">Student Studio Showcase</span>
+                    <h1>Game worlds shaped with the <span>Unreal Engine</span>.</h1>
+                    <p>
+                        GIGSBYTE is our major project studio page, redesigned with the cold-glow glass aesthetic,
+                        cinematic contrast, and premium sci-fi presentation from the Balance Odyssey site.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#games" class="button button-primary">Explore Games</a>
+                        <a href="#studio" class="button button-secondary">See Process</a>
+                    </div>
+                </div>
+                <div class="hero-panel reveal reveal-delay-1">
+                    <div class="glass-card feature-frame">
+                        <p class="panel-label">Current Focus</p>
+                        <h2>Immersive, browser-first prototypes</h2>
+                        <p>
+                            We build atmosphere-heavy experiences, preview them with video-led presentation,
+                            and treat every student prototype like a polished pitch.
+                        </p>
+                        <div class="metric-grid">
+                            <div>
+                                <strong>02</strong>
+                                <span>Playable concepts</span>
+                            </div>
+                            <div>
+                                <strong>2026</strong>
+                                <span>Academic cycle</span>
+                            </div>
+                            <div>
+                                <strong>3D</strong>
+                                <span>Visual-first workflows</span>
+                            </div>
+                            <div>
+                                <strong>UE</strong>
+                                <span>Prototype pipeline</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="studio-intro section" id="studio">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Studio Identity</span>
+                    <h2>Built like a launch page, not a classroom submission.</h2>
+                    <p>
+                        This redesign turns the project into a coherent studio presentation: deep navy surfaces,
+                        glass-panel layering, blue-cyan highlights, and content blocks that feel deliberate rather than generic.
+                    </p>
+                </div>
+                <div class="studio-grid">
+                    <article class="glass-card info-card reveal">
+                        <div class="icon-badge">01</div>
+                        <h3>Atmospheric Direction</h3>
+                        <p>
+                            The page now follows the Balance Odyssey palette: frozen cyan primaries, violet accents,
+                            dark layered backgrounds, and soft glow borders that create a premium game-pitch mood.
+                        </p>
+                    </article>
+                    <article class="glass-card info-card reveal reveal-delay-1">
+                        <div class="icon-badge tertiary">02</div>
+                        <h3>Academic Project Framing</h3>
+                        <p>
+                            Instead of placeholder text, the site explains the project as a student-built studio
+                            experiment focused on gameplay concepts, presentation, and iterative development.
+                        </p>
+                    </article>
+                    <article class="glass-card info-card reveal reveal-delay-2">
+                        <div class="icon-badge">03</div>
+                        <h3>Media-First Storytelling</h3>
+                        <p>
+                            Existing images and video clips are treated as hero assets and playable previews so the
+                            website sells the games visually before asking the visitor to read.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="games-showcase section" id="games">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Featured Games</span>
+                    <h2>Two concepts, one unified visual system.</h2>
+                    <p>
+                        Each game card uses the same layered glass treatment as Balance Odyssey while keeping enough separation
+                        to make the lineup feel like a real portfolio rather than copied blocks.
+                    </p>
+                </div>
+
+                <article class="game-card glass-card reveal">
+                    <div class="game-media">
+                        <img src="game1.png" alt="Balance Odyssey gameplay still" class="card-thumb" loading="lazy" decoding="async">
+                        <video src="game1.mp4" class="card-preview" muted loop playsinline preload="none" poster="game1.png"></video>
+                    </div>
+                    <div class="game-content">
+                        <span class="card-tag">Precision Platformer</span>
+                        <h3>Balance Odyssey</h3>
+                        <p>
+                            A physics-driven challenge about momentum, control, and nerve. Guide the sphere through unstable
+                            routes where one misread input can undo a perfect run.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Focuses on timing, platform control, and checkpoint rhythm</li>
+                            <li>Designed as a premium presentation of an academic gameplay prototype</li>
+                            <li>Leans into calm visuals while keeping challenge intensity high</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="games.html#balance-odyssey" class="button button-primary">Open Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card glass-card alternate reveal reveal-delay-1">
+                    <div class="game-media">
+                        <img src="game2.jpeg" alt="Endless Runner concept art" class="card-thumb" loading="lazy" decoding="async">
+                        <video src="game2.mp4" class="card-preview" muted loop playsinline preload="none" poster="game2.jpeg"></video>
+                    </div>
+                    <div class="game-content">
+                        <span class="card-tag tertiary-tag">Velocity Runner</span>
+                        <h3>Endless Runner</h3>
+                        <p>
+                            A high-speed survival concept built around reaction windows, route memory, and pressure escalation.
+                            The goal is simple: stay alive, stay clean, and keep the run going.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Structured around escalating speed and obstacle cadence</li>
+                            <li>Works as a contrasting second prototype in the same student portfolio</li>
+                            <li>Presented with the same cinematic glass UI language for brand consistency</li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="games.html#endless-runner" class="button button-secondary">View Preview</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="process-band section">
+                <div class="glass-card process-card reveal">
+                    <div class="section-heading compact">
+                        <span class="eyebrow">Development Flow</span>
+                        <h2>How the major project is structured.</h2>
+                    </div>
+                    <div class="process-grid">
+                        <div>
+                            <strong>Concept</strong>
+                            <p>Define the gameplay loop, target mood, and player challenge before implementation begins.</p>
+                        </div>
+                        <div>
+                            <strong>Prototype</strong>
+                            <p>Build interactions, movement, progression, and scene logic around the selected game idea.</p>
+                        </div>
+                        <div>
+                            <strong>Present</strong>
+                            <p>Package the work with cinematic web presentation so the project reads as intentional and complete.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-block section" id="contact">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Contact</span>
+                    <h2>Looking at the project, portfolio, or source material?</h2>
+                    <p>
+                        This page can act as the public-facing layer for the major project submission. Use it to share the studio,
+                        the game lineup, and the development direction in a cleaner format.
+                    </p>
+                </div>
+                <div class="contact-panel glass-card reveal reveal-delay-1">
+                    <div>
+                        <p class="panel-label">Reach the team</p>
+                        <h3>GIGSBYTE Project Team</h3>
+                        <p>For demo access, feedback, or project review, use the contact channel below.</p>
+                    </div>
+                    <a href="mailto:gigsbyte@email.com" class="button button-primary">Email Us</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-shell">
+                <div>
+                    <a href="#home" class="brandmark footer-brand">
+                        <img src="navlogo-transparent.png" alt="GIGSBYTE logo" loading="lazy" decoding="async">
+                    </a>
+                    <p>Student-built game concepts presented with the visual atmosphere of a premium launch site.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Navigate</h4>
+                    <a href="#home">Home</a>
+                    <a href="#studio">Studio</a>
+                    <a href="#games">Games</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Projects</h4>
+                    <a href="games.html#balance-odyssey">Balance Odyssey</a>
+                    <a href="games.html#endless-runner">Endless Runner</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GIGSBYTE. Major project showcase.</p>
+                <p>Redesigned with the Balance Odyssey theme system.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const navLinks = document.querySelectorAll('.nav-links a[data-section]');
+        const observedSections = document.querySelectorAll('section[id]');
+        const fadeElements = document.querySelectorAll('.reveal');
+        const topbar = document.querySelector('.topbar');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const primaryNavigation = document.querySelector('#primary-navigation');
+
+        const setActiveLink = (id) => {
+            navLinks.forEach((link) => {
+                link.classList.toggle('active', link.dataset.section === id);
+            });
+        };
+
+        const closeMenu = () => {
+            if (!topbar || !menuToggle) return;
+            topbar.classList.remove('menu-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open menu');
+        };
+
+        if (menuToggle && topbar && primaryNavigation) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = topbar.classList.toggle('menu-open');
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
+                menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+            });
+
+            primaryNavigation.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', closeMenu);
+            });
+
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 720) closeMenu();
+            });
+        }
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    setActiveLink(entry.target.id);
+                }
+            });
+        }, { threshold: 0.45 });
+
+        observedSections.forEach((section) => sectionObserver.observe(section));
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.18 });
+
+        fadeElements.forEach((element) => revealObserver.observe(element));
+
+        const backgroundVideo = document.querySelector('.video-bg');
+
+        const setBackgroundPlayback = () => {
+            if (!backgroundVideo) return;
+
+            const shouldPause =
+                document.hidden ||
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+                window.innerWidth <= 900;
+
+            if (shouldPause) {
+                backgroundVideo.pause();
+            } else {
+                backgroundVideo.play().catch(() => {});
+            }
+        };
+
+        const eagerVideoObserver = 'IntersectionObserver' in window
+            ? new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    const media = entry.target;
+                    const video = media.querySelector('.card-preview');
+                    if (video && video.dataset.src && !video.getAttribute('src')) {
+                        video.setAttribute('src', video.dataset.src);
+                        video.load();
+                    }
+                    observer.unobserve(media);
+                });
+            }, { rootMargin: '240px 0px' })
+            : null;
+
+        document.querySelectorAll('.game-media').forEach((media) => {
+            const video = media.querySelector('.card-preview');
+            if (!video) return;
+
+            if (video.getAttribute('src')) {
+                video.dataset.src = video.getAttribute('src');
+                video.removeAttribute('src');
+            }
+
+            if (eagerVideoObserver) {
+                eagerVideoObserver.observe(media);
+            } else if (video.dataset.src) {
+                video.setAttribute('src', video.dataset.src);
+                video.load();
+            }
+
+            const playPreview = () => {
+                if (video.dataset.src && !video.getAttribute('src')) {
+                    video.setAttribute('src', video.dataset.src);
+                    video.load();
+                }
+                video.currentTime = 0;
+                video.play().catch(() => {});
+            };
+
+            const stopPreview = () => {
+                video.pause();
+                video.currentTime = 0;
+            };
+
+            media.addEventListener('mouseenter', playPreview);
+            media.addEventListener('mouseleave', stopPreview);
+            media.addEventListener('focusin', playPreview);
+            media.addEventListener('focusout', stopPreview);
+        });
+
+        document.addEventListener('visibilitychange', setBackgroundPlayback);
+        window.addEventListener('resize', setBackgroundPlayback);
+        window.addEventListener('load', () => setActiveLink('home'));
+        window.addEventListener('load', setBackgroundPlayback);
+    </script>
+</body>
+</html>
